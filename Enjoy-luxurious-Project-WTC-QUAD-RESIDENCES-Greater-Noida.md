@@ -1,0 +1,5 @@
+[Wtc Quad Residences](http://www.wtcnoidaphase3.org.in/wtc-the-quad-residences/) situated on the banks of the waterway Yamuna at Tech Zone - 4 Greater Noida, WTC The Quad is a provide of 1 BHK extravagance flats and overhauled studios with ultra current civilities and wonderful vibe. 
+This extravagance living location is arranged with vehicle free people on foot that permit you to encounter the serene strolling. Delightfully finished courts and current recreational offices add to its allurement. WTC Quad Residences confront a substantial riverfront road where you can revive your brain, body and soul. Spread crosswise over 42 sections of land, this point of interest setting is composed with most extreme green and open spaces. 
+WTC The Quad highlights scores of sumptuous recreational exercises. Planned with extravagance and the most noteworthy principles, these homes offer the greatest level of security. Encounter the world-class expectations for everyday comforts at WTC Quad Residences; intended to remain associated with worldwide business.
+More Info- http://www.wtcnoidaphase3.org.in/wtc-the-quad-residences/
+	
